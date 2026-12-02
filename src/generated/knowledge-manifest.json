@@ -105,7 +105,7 @@
     "documentPath": "knowledge/generated/prepared/website__web-calendar-de55b331.md",
     "title": "Calendar — The Place",
     "url": "https://www.theplacega.org/calendar",
-    "fetchedAt": "2026-11-29T17:55:44.373Z",
+    "fetchedAt": "2026-12-02T06:58:56.616Z",
     "sourceType": "official_website",
     "priority": 50
   },
@@ -115,7 +115,7 @@
     "documentPath": "knowledge/generated/prepared/website__web-newsletter-89967774.md",
     "title": "Newsletter — The Place",
     "url": "https://www.theplacega.org/newsletter",
-    "fetchedAt": "2026-09-01T14:10:36.578Z",
+    "fetchedAt": "2026-12-02T06:58:58.092Z",
     "sourceType": "official_website",
     "priority": 50
   },
@@ -395,7 +395,7 @@
     "documentPath": "knowledge/generated/prepared/website__web-newsletter-august-newsletter-for-the-place-a93d0cc7.md",
     "title": "August 2026 Newsletter for The Place — The Place",
     "url": "https://www.theplacega.org/newsletter/august-newsletter-for-the-place",
-    "fetchedAt": "2026-10-16T20:51:04.023Z",
+    "fetchedAt": "2026-12-02T06:59:12.022Z",
     "sourceType": "official_website",
     "priority": 50
   },
@@ -526,6 +526,16 @@
     "title": "The Place's Holiday House Brings Joy, Dignity, and Hope to More Than 2,100 Children This Christmas Season — The Place",
     "url": "https://www.theplacega.org/media-room-posts/the-places-holiday-house-brings-joy-dignity-and-hope-to-more-than-2100-children-this-christmas-season",
     "fetchedAt": "2026-10-16T20:51:11.621Z",
+    "sourceType": "official_website",
+    "priority": 50
+  },
+  {
+    "id": "web-newsletter-november-newsletter-for-the-place-be85deda",
+    "fileName": "website__web-newsletter-november-newsletter-for-the-place-be85deda.md",
+    "documentPath": "knowledge/generated/prepared/website__web-newsletter-november-newsletter-for-the-place-be85deda.md",
+    "title": "November 2026 Newsletter for The Place — The Place",
+    "url": "https://www.theplacega.org/newsletter/november-newsletter-for-the-place",
+    "fetchedAt": "2026-12-02T07:00:26.209Z",
     "sourceType": "official_website",
     "priority": 50
   },

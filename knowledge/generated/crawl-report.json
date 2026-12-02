@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://www.theplacega.org",
-  "crawledAt": "2026-11-30T22:42:14.738Z",
+  "crawledAt": "2026-12-02T07:00:30.147Z",
   "maxPages": 250,
   "indexedPages": [
     {
@@ -67,13 +67,13 @@
       "id": "web-calendar-de55b331",
       "title": "Calendar — The Place",
       "url": "https://www.theplacega.org/calendar",
-      "fetchedAt": "2026-11-29T17:55:44.373Z"
+      "fetchedAt": "2026-12-02T06:58:56.616Z"
     },
     {
       "id": "web-newsletter-89967774",
       "title": "Newsletter — The Place",
       "url": "https://www.theplacega.org/newsletter",
-      "fetchedAt": "2026-09-01T14:10:36.578Z"
+      "fetchedAt": "2026-12-02T06:58:58.092Z"
     },
     {
       "id": "web-newsletter-april-newsletter-for-the-place-4813203b",
@@ -241,7 +241,7 @@
       "id": "web-newsletter-august-newsletter-for-the-place-a93d0cc7",
       "title": "August 2026 Newsletter for The Place — The Place",
       "url": "https://www.theplacega.org/newsletter/august-newsletter-for-the-place",
-      "fetchedAt": "2026-10-16T20:51:04.023Z"
+      "fetchedAt": "2026-12-02T06:59:12.022Z"
     },
     {
       "id": "web-host-a-holiday-house-drive-e1ae04e8",
@@ -320,6 +320,12 @@
       "title": "The Place's Holiday House Brings Joy, Dignity, and Hope to More Than 2,100 Children This Christmas Season — The Place",
       "url": "https://www.theplacega.org/media-room-posts/the-places-holiday-house-brings-joy-dignity-and-hope-to-more-than-2100-children-this-christmas-season",
       "fetchedAt": "2026-10-16T20:51:11.621Z"
+    },
+    {
+      "id": "web-newsletter-november-newsletter-for-the-place-be85deda",
+      "title": "November 2026 Newsletter for The Place — The Place",
+      "url": "https://www.theplacega.org/newsletter/november-newsletter-for-the-place",
+      "fetchedAt": "2026-12-02T07:00:26.209Z"
     },
     {
       "id": "web-calendar-forsyth-county-drive-through-pet-food-supply-pantry-205ae801",
@@ -573,5 +579,5 @@
   "blockedPages": [],
   "retainedPages": [],
   "approvedRemovedPages": [],
-  "totalIndexed": 89
+  "totalIndexed": 90
 }

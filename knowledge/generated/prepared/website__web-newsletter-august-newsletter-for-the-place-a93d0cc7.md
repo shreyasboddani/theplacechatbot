@@ -8,6 +8,7 @@ Canonical URL: https://www.theplacega.org/newsletter/august-newsletter-for-the-p
 
 - August 2026 Newsletter for The Place
 - Join Hearts of Impact, Give Hope Every Month!
+- November 2026 Newsletter for The Place
 - July 2026 Newsletter for The Place
 
 ## Approved page content
@@ -56,6 +57,7 @@ Hearts of Impact is our monthly giving community. When you join, you help The Pl
 Monthly gifts help provide food, housing support, and hope when neighbors need it most. Because these gifts are steady and reliable, we can plan ahead, respond faster, and serve more people when needs rise.
 Your monthly support means families don’t have to wait for help.
 Join Hearts of Impact today and make a difference every single month.
+November 2026 Newsletter for The Place
 July 2026 Newsletter for The Place
 
 ## Relevant official links
@@ -63,6 +65,9 @@ July 2026 Newsletter for The Place
 - Greg Tirico: https://www.theplacega.org/newsletter
 - See More Upcoming Events: https://www.theplacega.org/upcoming-events
 - Notes from The Place: https://www.theplacega.org/notes-from-the-place
+- Previous
+Previous
+November 2026 Newsletter for The Place: https://www.theplacega.org/newsletter/november-newsletter-for-the-place
 - Next
 Next
 July 2026 Newsletter for The Place: https://www.theplacega.org/newsletter/july-newsletter-for-the-place
