@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://www.theplacega.org",
-  "crawledAt": "2026-12-02T07:00:30.147Z",
+  "crawledAt": "2026-12-03T11:42:54.114Z",
   "maxPages": 250,
   "indexedPages": [
     {
@@ -67,7 +67,7 @@
       "id": "web-calendar-de55b331",
       "title": "Calendar — The Place",
       "url": "https://www.theplacega.org/calendar",
-      "fetchedAt": "2026-12-02T06:58:56.616Z"
+      "fetchedAt": "2026-12-03T11:41:35.846Z"
     },
     {
       "id": "web-newsletter-89967774",
