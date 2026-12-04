@@ -1224,12 +1224,16 @@
     "id": "web-financials-7d99de46",
     "title": "Financials | Discover Our Legacy — Get Involved Today — The Place",
     "canonicalUrl": "https://www.theplacega.org/financials",
-    "fetchedAt": "2026-10-16T20:51:00.211Z",
-    "text": "Financials\nAs a non-profit organization supported by volunteers and donors, we value transparency in how we delegate our resources.\nIRS FORM 990\nFY 2025\nFY 2024\nShort FY 2023\n2022\nANNUAL AUDIT\nFY 2025\nFY 2024\nShort FY 2023\n2022",
+    "fetchedAt": "2026-12-04T18:04:34.841Z",
+    "text": "Financials\nAs a non-profit organization supported by volunteers and donors, we value transparency in how we delegate our resources.\nIRS FORM 990\nFY 2026\nFY 2025\nFY 2024\nShort FY 2023\n2022\nANNUAL AUDIT\nFY 2026\nFY 2025\nFY 2024\nShort FY 2023\n2022",
     "headings": [
       "Financials"
     ],
     "links": [
+      {
+        "label": "FY 2026",
+        "url": "https://www.theplacega.org/s/The-Place-990-63026-Public-Disclosure-Copy.pdf"
+      },
       {
         "label": "FY 2025",
         "url": "https://www.theplacega.org/s/The-Place-of-Forsyth-County-6-30-25-990-V2.pdf"
@@ -1245,6 +1249,10 @@
       {
         "label": "2022",
         "url": "https://www.theplacega.org/s/The-Place-2022-990.pdf"
+      },
+      {
+        "label": "FY 2026",
+        "url": "https://www.theplacega.org/s/AUDIT-REPORT-6-30-26-final.pdf"
       },
       {
         "label": "FY 2025",

@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://www.theplacega.org",
-  "crawledAt": "2026-12-03T11:42:54.114Z",
+  "crawledAt": "2026-12-04T18:06:18.045Z",
   "maxPages": 250,
   "indexedPages": [
     {
@@ -181,7 +181,7 @@
       "id": "web-financials-7d99de46",
       "title": "Financials | Discover Our Legacy — Get Involved Today — The Place",
       "url": "https://www.theplacega.org/financials",
-      "fetchedAt": "2026-10-16T20:51:00.211Z"
+      "fetchedAt": "2026-12-04T18:04:34.841Z"
     },
     {
       "id": "web-history-b11ce65d",
