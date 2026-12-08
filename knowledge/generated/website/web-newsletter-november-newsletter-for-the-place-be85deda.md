@@ -3,7 +3,7 @@
 Source ID: web-newsletter-november-newsletter-for-the-place-be85deda
 Source type: official_website
 Canonical URL: https://www.theplacega.org/newsletter/november-newsletter-for-the-place
-Fetched at: 2026-12-02T07:00:26.209Z
+Fetched at: 2026-12-08T21:26:26.619Z
 
 ## Page content
 
@@ -43,7 +43,7 @@ Hearts of Impact is our monthly giving community. When you join, you help The Pl
 Monthly gifts help provide food, housing support, and hope when neighbors need it most. Because these gifts are steady and reliable, we can plan ahead, respond faster, and serve more people when needs rise.
 Your monthly support means families don’t have to wait for help.
 Join Hearts of Impact today and make a difference every single month.
-August 2026 Newsletter for The Place
+October 2026 Newsletter for The Place
 
 ## Relevant links
 
@@ -53,4 +53,4 @@ August 2026 Newsletter for The Place
 - Support Holiday House: https://www.theplacega.org/holidayhouse
 - Next
 Next
-August 2026 Newsletter for The Place: https://www.theplacega.org/newsletter/august-newsletter-for-the-place
+October 2026 Newsletter for The Place: https://www.theplacega.org/newsletter/october-newsletter-for-the-place

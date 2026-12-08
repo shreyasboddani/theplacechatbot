@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-07T22:58:11.617Z",
+  "preparedAt": "2026-12-08T21:27:06.713Z",
   "successfullyIndexedPages": [
     {
       "id": "web-home-8044e23b",
@@ -65,13 +65,13 @@
       "id": "web-calendar-de55b331",
       "title": "Calendar — The Place",
       "url": "https://www.theplacega.org/calendar",
-      "fetchedAt": "2026-12-03T11:41:35.846Z"
+      "fetchedAt": "2026-12-08T21:25:51.650Z"
     },
     {
       "id": "web-newsletter-89967774",
       "title": "Newsletter — The Place",
       "url": "https://www.theplacega.org/newsletter",
-      "fetchedAt": "2026-12-02T06:58:58.092Z"
+      "fetchedAt": "2026-12-08T21:25:53.265Z"
     },
     {
       "id": "web-newsletter-april-newsletter-for-the-place-4813203b",
@@ -239,7 +239,7 @@
       "id": "web-newsletter-august-newsletter-for-the-place-a93d0cc7",
       "title": "August 2026 Newsletter for The Place — The Place",
       "url": "https://www.theplacega.org/newsletter/august-newsletter-for-the-place",
-      "fetchedAt": "2026-12-02T06:59:12.022Z"
+      "fetchedAt": "2026-12-08T21:26:15.388Z"
     },
     {
       "id": "web-host-a-holiday-house-drive-e1ae04e8",
@@ -323,7 +323,13 @@
       "id": "web-newsletter-november-newsletter-for-the-place-be85deda",
       "title": "November 2026 Newsletter for The Place — The Place",
       "url": "https://www.theplacega.org/newsletter/november-newsletter-for-the-place",
-      "fetchedAt": "2026-12-02T07:00:26.209Z"
+      "fetchedAt": "2026-12-08T21:26:26.619Z"
+    },
+    {
+      "id": "web-newsletter-october-newsletter-for-the-place-731fb361",
+      "title": "October 2026 Newsletter for The Place — The Place",
+      "url": "https://www.theplacega.org/newsletter/october-newsletter-for-the-place",
+      "fetchedAt": "2026-12-08T21:27:05.533Z"
     },
     {
       "id": "web-calendar-forsyth-county-drive-through-pet-food-supply-pantry-205ae801",
@@ -617,7 +623,7 @@
   "conflictingInformation": [],
   "missingLinks": [],
   "unmappedSourceDocuments": [],
-  "totalDocumentsPrepared": 119,
+  "totalDocumentsPrepared": 120,
   "officialDocuments": [
     {
       "id": "volunteer-handbook-2026",
