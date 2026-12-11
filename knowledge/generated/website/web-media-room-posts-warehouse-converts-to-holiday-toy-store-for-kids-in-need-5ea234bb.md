@@ -1,0 +1,23 @@
+# Warehouse converts to holiday toy store for kids in need — The Place
+
+Source ID: web-media-room-posts-warehouse-converts-to-holiday-toy-store-for-kids-in-need-5ea234bb
+Source type: official_website
+Canonical URL: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
+Fetched at: 2026-12-11T02:42:34.586Z
+
+## Page content
+
+Warehouse converts to holiday toy store for kids in need
+Warehouse converts to holiday toy store for kids in need. Photo: FOX 5 Atlanta
+Holiday House expected to provide gifts to 2,000 children in Forsyth County
+7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say
+
+## Relevant links
+
+- Greg Tirico: https://www.theplacega.org/media-room-posts
+- Previous
+Previous
+Holiday House expected to provide gifts to 2,000 children in Forsyth County: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- Next
+Next
+7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say

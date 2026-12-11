@@ -7,6 +7,8 @@ Canonical URL: https://www.theplacega.org/media-room-posts
 ## Important headings
 
 - PressReleases
+- Holiday House expected to provide gifts to 2,000 children in Forsyth County
+- Warehouse converts to holiday toy store for kids in need
 - 7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say
 - How The Place is providing a living space for young women facing housing insecurity
 - The Cottage Provides Young Women Facing Housing Insecurity with a Path to Stability and Success
@@ -20,6 +22,10 @@ Canonical URL: https://www.theplacega.org/media-room-posts
 
 Press
 Releases
+Holiday House expected to provide gifts to 2,000 children in Forsyth County
+Read more at Forsyth County News
+Warehouse converts to holiday toy store for kids in need
+Read more at FOX 5 Atlanta
 7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say
 Read more at The Spruce, Yahoo, Southern Living, and Martha Stewart
 How The Place is providing a living space for young women facing housing insecurity
@@ -33,6 +39,10 @@ The Place Hosts "Heartsgiving" to Support Local Families in Need
 
 ## Relevant official links
 
+- Holiday House expected to provide gifts to 2,000 children in Forsyth County: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- Read More: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- Warehouse converts to holiday toy store for kids in need: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
+- Read More: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
 - 7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say
 - Read More: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say
 - How The Place is providing a living space for young women facing housing insecurity: https://www.theplacega.org/media-room-posts/how-the-place-is-providing-a-living-space-for-young-women-facing-housing-insecurity

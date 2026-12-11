@@ -3,12 +3,16 @@
 Source ID: web-media-room-posts-5dd8e022
 Source type: official_website
 Canonical URL: https://www.theplacega.org/media-room-posts
-Fetched at: 2026-10-16T20:51:08.536Z
+Fetched at: 2026-12-11T02:41:51.743Z
 
 ## Page content
 
 Press
 Releases
+Holiday House expected to provide gifts to 2,000 children in Forsyth County
+Read more at Forsyth County News
+Warehouse converts to holiday toy store for kids in need
+Read more at FOX 5 Atlanta
 7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say
 Read more at The Spruce, Yahoo, Southern Living, and Martha Stewart
 How The Place is providing a living space for young women facing housing insecurity
@@ -22,6 +26,10 @@ The Place Hosts "Heartsgiving" to Support Local Families in Need
 
 ## Relevant links
 
+- Holiday House expected to provide gifts to 2,000 children in Forsyth County: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- Read More: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- Warehouse converts to holiday toy store for kids in need: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
+- Read More: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
 - 7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say
 - Read More: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say
 - How The Place is providing a living space for young women facing housing insecurity: https://www.theplacega.org/media-room-posts/how-the-place-is-providing-a-living-space-for-young-women-facing-housing-insecurity

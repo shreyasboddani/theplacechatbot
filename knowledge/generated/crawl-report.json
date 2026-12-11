@@ -1,6 +1,6 @@
 {
   "startedFrom": "https://www.theplacega.org",
-  "crawledAt": "2026-12-08T21:27:06.390Z",
+  "crawledAt": "2026-12-11T02:42:34.900Z",
   "maxPages": 250,
   "indexedPages": [
     {
@@ -67,7 +67,7 @@
       "id": "web-calendar-de55b331",
       "title": "Calendar — The Place",
       "url": "https://www.theplacega.org/calendar",
-      "fetchedAt": "2026-12-08T21:25:51.650Z"
+      "fetchedAt": "2026-12-11T02:41:28.550Z"
     },
     {
       "id": "web-newsletter-89967774",
@@ -265,19 +265,19 @@
       "id": "web-media-room-d75c018c",
       "title": "Media Room — The Place",
       "url": "https://www.theplacega.org/media-room",
-      "fetchedAt": "2026-09-23T14:18:02.268Z"
+      "fetchedAt": "2026-12-11T02:41:51.010Z"
     },
     {
       "id": "web-media-room-posts-5dd8e022",
       "title": "Media Room — The Place",
       "url": "https://www.theplacega.org/media-room-posts",
-      "fetchedAt": "2026-10-16T20:51:08.536Z"
+      "fetchedAt": "2026-12-11T02:41:51.743Z"
     },
     {
       "id": "web-media-room-posts-7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-p-ace60086",
       "title": "7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say — The Place",
       "url": "https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say",
-      "fetchedAt": "2026-09-23T14:17:52.409Z"
+      "fetchedAt": "2026-12-11T02:41:52.249Z"
     },
     {
       "id": "web-media-room-posts-how-the-place-is-providing-a-living-space-for-young-women-facing-housing-insecurity-88f8a70e",
@@ -332,6 +332,18 @@
       "title": "October 2026 Newsletter for The Place — The Place",
       "url": "https://www.theplacega.org/newsletter/october-newsletter-for-the-place",
       "fetchedAt": "2026-12-08T21:27:05.533Z"
+    },
+    {
+      "id": "web-media-room-posts-holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county-e83e393e",
+      "title": "Holiday House expected to provide gifts to 2,000 children in Forsyth County — The Place",
+      "url": "https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county",
+      "fetchedAt": "2026-12-11T02:42:34.088Z"
+    },
+    {
+      "id": "web-media-room-posts-warehouse-converts-to-holiday-toy-store-for-kids-in-need-5ea234bb",
+      "title": "Warehouse converts to holiday toy store for kids in need — The Place",
+      "url": "https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need",
+      "fetchedAt": "2026-12-11T02:42:34.586Z"
     },
     {
       "id": "web-calendar-forsyth-county-drive-through-pet-food-supply-pantry-205ae801",
@@ -572,5 +584,5 @@
   "blockedPages": [],
   "retainedPages": [],
   "approvedRemovedPages": [],
-  "totalIndexed": 91
+  "totalIndexed": 93
 }

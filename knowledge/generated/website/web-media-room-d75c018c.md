@@ -3,17 +3,25 @@
 Source ID: web-media-room-d75c018c
 Source type: official_website
 Canonical URL: https://www.theplacega.org/media-room
-Fetched at: 2026-09-23T14:18:02.268Z
+Fetched at: 2026-12-11T02:41:51.010Z
 
 ## Page content
 
 Media Room
 News Updates From Our Team
+Read more at Forsyth County News
+Read more at FOX 5 Atlanta
 Read more at The Spruce, Yahoo, Southern Living, and Martha Stewart
 Read more at Forsyth County News
 
 ## Relevant links
 
+- https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- Holiday House expected to provide gifts to 2,000 children in Forsyth County: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- Read more →: https://www.theplacega.org/media-room-posts/holiday-house-expected-to-provide-gifts-to-2000-children-in-forsyth-county
+- https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
+- Warehouse converts to holiday toy store for kids in need: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
+- Read more →: https://www.theplacega.org/media-room-posts/warehouse-converts-to-holiday-toy-store-for-kids-in-need
 - https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say
 - 7 Things You Shouldn’t Donate Just Because You Feel Guilty Throwing Them Away, Decluttering Pros Say: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say
 - Read more →: https://www.theplacega.org/media-room-posts/7-things-you-shouldnt-donate-just-because-you-feel-guilty-throwing-them-away-decluttering-pros-say
