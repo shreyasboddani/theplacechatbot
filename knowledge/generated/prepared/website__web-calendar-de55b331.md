@@ -7,8 +7,6 @@ Canonical URL: https://www.theplacega.org/calendar
 ## Important headings
 
 - Upcoming Events
-- Mobile Pantry at Cumming Elementary
-- Mobile Pantry at Chattahoochee Elementary
 - Free GED Classes
 - Free GED Classes
 - Mobile Pantry at Chestatee Elementary
@@ -46,28 +44,12 @@ Canonical URL: https://www.theplacega.org/calendar
 - Free GED Classes
 - Free GED Classes
 - Free GED Classes
+- Free GED Classes
+- Free GED Classes
 
 ## Approved page content
 
 Upcoming Events
-Mobile Pantry at Cumming Elementary
-Saturday, December 12, 2026
-10:00 AM
-11:00 AM
-Cumming Elementary
-(map)
-Google Calendar
-ICS
-Everyone is welcome! Come get fresh produce, frozen meats, non-perishable items, and eggs (when available).
-Mobile Pantry at Chattahoochee Elementary
-Saturday, December 12, 2026
-11:30 AM
-12:30 PM
-Chattahoochee Elementary
-(map)
-Google Calendar
-ICS
-Everyone is welcome! Come get fresh produce, frozen meats, non-perishable items, and eggs (when available).
 Free GED Classes
 Monday, December 14, 2026
 6:00 PM
@@ -447,6 +429,24 @@ Cumming Elementary
 (map)
 Google Calendar
 ICS
+Mobile Pantry at Chattahoochee Elementary
+Saturday, December 12, 2026
+11:30 AM
+12:30 PM
+Chattahoochee Elementary
+(map)
+Google Calendar
+ICS
+Everyone is welcome! Come get fresh produce, frozen meats, non-perishable items, and eggs (when available).
+Mobile Pantry at Cumming Elementary
+Saturday, December 12, 2026
+10:00 AM
+11:00 AM
+Cumming Elementary
+(map)
+Google Calendar
+ICS
+Everyone is welcome! Come get fresh produce, frozen meats, non-perishable items, and eggs (when available).
 Free GED Classes
 Wednesday, December 9, 2026
 6:00 PM
@@ -672,35 +672,9 @@ Cumming Elementary
 (map)
 Google Calendar
 ICS
-Mobile Pantry at New Hope Elementary
-Saturday, October 24, 2026
-11:30 AM
-12:30 PM
-New Hope Elementary
-(map)
-Google Calendar
-ICS
-Everyone is welcome! Come get fresh produce, frozen meats, non-perishable items, and eggs (when available).
-Mobile Pantry at Brandywine Elementary
-Saturday, October 24, 2026
-10:00 AM
-11:00 AM
-Brandywine Elementary
-(map)
-Google Calendar
-ICS
-Everyone is welcome! Come get fresh produce, frozen meats, non-perishable items, and eggs (when available).
 
 ## Relevant official links
 
-- https://www.theplacega.org/calendar/mobile-pantry-forsyth-november-7k66l: https://www.theplacega.org/calendar/mobile-pantry-forsyth-november-7k66l
-- Mobile Pantry at Cumming Elementary: https://www.theplacega.org/calendar/mobile-pantry-forsyth-november-7k66l
-- ICS: https://www.theplacega.org/calendar/mobile-pantry-forsyth-november-7k66l
-- View Event →: https://www.theplacega.org/calendar/mobile-pantry-forsyth-november-7k66l
-- https://www.theplacega.org/calendar/mobile-pantry-forsyth-chattahoochee-december: https://www.theplacega.org/calendar/mobile-pantry-forsyth-chattahoochee-december
-- Mobile Pantry at Chattahoochee Elementary: https://www.theplacega.org/calendar/mobile-pantry-forsyth-chattahoochee-december
-- ICS: https://www.theplacega.org/calendar/mobile-pantry-forsyth-chattahoochee-december
-- View Event →: https://www.theplacega.org/calendar/mobile-pantry-forsyth-chattahoochee-december
 - https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb: https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb
 - Free GED Classes: https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb
 - ICS: https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb
@@ -793,3 +767,11 @@ Everyone is welcome! Come get fresh produce, frozen meats, non-perishable items,
 - Free GED Classes: https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp
 - ICS: https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp
 - View Event →: https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp
+- https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb-hb3hc-5xtf9-spkck-xzs79-zhmb8-k5wp7-l7232-hzfz7-xbkyn-s37s7: https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb-hb3hc-5xtf9-spkck-xzs79-zhmb8-k5wp7-l7232-hzfz7-xbkyn-s37s7
+- Free GED Classes: https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb-hb3hc-5xtf9-spkck-xzs79-zhmb8-k5wp7-l7232-hzfz7-xbkyn-s37s7
+- ICS: https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb-hb3hc-5xtf9-spkck-xzs79-zhmb8-k5wp7-l7232-hzfz7-xbkyn-s37s7
+- View Event →: https://www.theplacega.org/calendar/free-ged-classes-dh7mh-hc34f-5s5zj-mrzzh-fty3x-ntp9b-rx7h3-f6sf4-rcc8j-l3rz5-a5259-sxbj7-5pk9w-l983g-4kzwy-hc3mb-hb3hc-5xtf9-spkck-xzs79-zhmb8-k5wp7-l7232-hzfz7-xbkyn-s37s7
+- https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp-nj6lw: https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp-nj6lw
+- Free GED Classes: https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp-nj6lw
+- ICS: https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp-nj6lw
+- View Event →: https://www.theplacega.org/calendar/free-ged-classes-6t997-zlysg-d4yp4-syh62-xat6g-nf3y3-ergt8-rbe43-ra5lx-8c5f8-dr2x7-45wxx-8nfpk-c78rj-9hyry-bxysb-yr659-llcl8-hgte5-d5n7r-l9y75-9trx6-f98e9-3mzyj-p93cp-nj6lw
