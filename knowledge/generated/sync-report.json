@@ -1,5 +1,5 @@
 {
-  "preparedAt": "2026-12-17T15:53:04.973Z",
+  "preparedAt": "2026-12-18T15:50:27.888Z",
   "successfullyIndexedPages": [
     {
       "id": "web-home-8044e23b",
@@ -197,7 +197,7 @@
       "id": "web-careers-9638b545",
       "title": "Careers — The Place",
       "url": "https://www.theplacega.org/careers",
-      "fetchedAt": "2026-11-19T18:20:59.798Z"
+      "fetchedAt": "2026-12-18T15:49:29.272Z"
     },
     {
       "id": "web-board-of-directors-8d8056e2",
@@ -562,36 +562,23 @@
   ],
   "failedPages": [
     {
-      "url": "https://www.theplacega.org/matching-gifts",
-      "reason": "No meaningful public page content found"
-    },
-    {
-      "url": "https://www.theplacega.org/gala-recap",
-      "reason": "No meaningful public page content found"
-    },
-    {
       "url": "https://www.theplacega.org/furniture-pickup-request",
-      "reason": "No meaningful public page content found"
-    },
-    {
-      "url": "https://www.theplacega.org/faroi",
-      "reason": "No meaningful public page content found"
-    },
-    {
-      "url": "https://www.theplacega.org/upcoming-events",
       "reason": "No meaningful public page content found"
     },
     {
       "url": "https://www.theplacega.org/volunteer-handbook",
       "reason": "Refusing to fetch or follow a URL outside The Place website."
-    }
-  ],
-  "duplicatePages": [
+    },
     {
-      "url": "https://www.theplacega.org/home",
-      "duplicateOf": "https://www.theplacega.org/"
+      "url": "https://www.theplacega.org/matching-gifts",
+      "reason": "No meaningful public page content found"
+    },
+    {
+      "url": "https://www.theplacega.org/upcoming-events",
+      "reason": "No meaningful public page content found"
     }
   ],
+  "duplicatePages": [],
   "retainedPages": [],
   "approvedRemovedPages": [],
   "pendingFaqEntries": [
