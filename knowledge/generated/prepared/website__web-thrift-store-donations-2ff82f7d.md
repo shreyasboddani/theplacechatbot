@@ -1,4 +1,4 @@
-# Thrift Store Donations | Celebrate & Support Now — The Place
+# Thrift Store Donations in Cumming & Dawsonville — The Place
 
 Source ID: web-thrift-store-donations-2ff82f7d
 Source type: official_website
